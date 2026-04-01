@@ -25,7 +25,7 @@ const About: React.FC = () => {
             <FadeIn direction="from-left">
               <div className="relative z-10 rounded-[2rem] overflow-hidden shadow-[0_20px_60px_-15px_rgba(37,99,235,0.4)] transition-transform duration-700 group-hover:scale-[1.02] bg-stone-900 border-8 border-stone-800">
                 <img
-                  src="brand-art.png"
+                  src="/banner/brand-art.png"
                   alt="Talk Jhal Dhaka Metro Rickshaw Art"
                   className="w-full h-auto block transition-all duration-500"
                   onError={(e) => {
